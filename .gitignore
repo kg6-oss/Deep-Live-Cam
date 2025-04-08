@@ -23,6 +23,7 @@ models/GFPGANv1.4.pth
 *.onnx
 models/DMDNet.pth
 faceswap/
-.vscode/
 switch_states.json
 venv.rar
+config.bat
+node_modules
